@@ -1,9 +1,34 @@
 #include <stdio.h>
+# include<string.h>
 
-int main()
-{
-    printf("Student Management System\n");
-    printf("My first C project!\n");
+struct Student {
+    int id;
+    char name[50];
+    int age;
+    float marks;
+};
+
+int main() {
+struct Student s1;
+
+printf("Enter Student ID: ");
+scanf("%d", &s1.id);
+
+printf("Enter Age: ");
+scanf("%d", &s1.age);
+
+printf("Enter Marks: ");
+scanf("%f", &s1.marks);
+
+printf("Enter Name: ");
+scanf(" ");
+fgets(s1.name, sizeof(s1.name), stdin);
+
+printf("Student ID: %d\n", s1.id);
+printf("Name: %s\n", s1.name);
+printf("Age: %d\n", s1.age);
+printf("Marks: %.2f\n", s1.marks);
+
 
     return 0;
 }
